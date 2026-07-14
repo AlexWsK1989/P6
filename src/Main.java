@@ -5,6 +5,7 @@ public class Main {
 
 
 
+
 int hours = 8;
 System.out.println(hours + " часов");
 byte days = 5 ;
