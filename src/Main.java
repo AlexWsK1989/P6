@@ -4,18 +4,20 @@ public class Main {
     public static void main(String[] args) {
 
 
+
+
 int hours = 8;
 System.out.println(hours + " часов");
 byte days = 5 ;
 System.out.println(days+" дней");
 short months = 12;
 System.out.println(months +" месяцев");
-long minutes = 1400;
+double minutes = 1400;
 System.out.println(minutes+" минут");
 
 float buckwheatKg = 2;
 System.out.println(buckwheatKg+" кг гречки");
-float onePortion = buckwheatKg / 5;
+double onePortion = buckwheatKg / 5;
 System.out.println(" Порция гречки весит" + onePortion + "кг");
 
 byte cat = 3;
@@ -40,7 +42,7 @@ long e = 987678965549L;
 System.out.println(e);
 float f = 27.12f;
 System.out.println(f);
-float  h = 2.786f;
+double  h = 2.786f;
 System.out.println(h);
 
 
@@ -158,7 +160,7 @@ int annualIncomeBonus3 = 83853*12;
 System.out.println(annualIncomeBonus3+" рублей будет годовой доход с повышением зарплаты у Кристины");
 int differenceIncome = 894432-813120;
 System.out.println(differenceIncome+" рублей разница годового дохода у Маши");
-int differenceIncome2 = 1104706-1004280;
+int differenceIncome2 = 1104708-1004280;
 System.out.println(differenceIncome2+" рублей разница годового дохода у Дениса");
 int differenceIncome3 = 1006236-914760;
 System.out.println(differenceIncome3+" рублей разница годового дохода у Кристины");
