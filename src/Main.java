@@ -42,7 +42,7 @@ long e = 987678965549L;
 System.out.println(e);
 float f = 27.12f;
 System.out.println(f);
-float  h = 2.786f;
+double  h = 2.786f;
 System.out.println(h);
 
 
